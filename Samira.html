@@ -1,0 +1,152 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Identidad Afro - Página</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --accent:#f59e0b;
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#071026 0%, #092033 100%);color:#e6eef6}
+    .container{max-width:1000px;margin:32px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:20px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    header{display:flex;gap:16px;align-items:center}
+    .brand{display:flex;flex-direction:column}
+    h1{margin:0;font-size:1.6rem;letter-spacing:-0.2px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .video-wrap{margin:18px 0;border-radius:12px;overflow:hidden;background:var(--card);padding:12px}
+    video{width:100%;height:auto;display:block;border-radius:8px;background:#000}
+    main{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .q{display:flex;gap:16px;align-items:flex-start}
+    .qnum{min-width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ef4444);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071026}
+    h2.qtitle{margin:0;font-size:1rem}
+    p.answer{margin:10px 0 0;color:#dbeafe;line-height:1.5}
+    footer{margin-top:20px;color:var(--muted);font-size:0.9rem;text-align:center}
+    @media(min-width:760px){main{grid-template-columns:repeat(2,1fr)}}
+    /* subtle focus styles */
+    a,button,video{outline-color:var(--accent)}
+    .download{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#f97316);color:#071026;font-weight:700;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Reflexión sobre identidad afro</h1>
+        <p class="lead">Una página creada para presentar respuestas personales sobre la identidad afro y un video adjunto.</p>
+      </div>
+    </header><div class="video-wrap">
+  <!--
+    INSTRUCCIONES SOBRE EL VIDEO:
+    1) Por defecto la etiqueta <source> apunta a "VID-20251103-WA0007.mp4"; coloca ese archivo en la misma carpeta que este .html para que el video se reproduzca.
+    2) Si quieres usar la ruta completa del servidor o un enlace, reemplaza el atributo `src` por la URL correcta.
+  -->
+  <video controls playsinline poster="" aria-label="Video sobre identidad afro">
+    <source src="VID-20251103-WA0007.mp4" type="video/mp4">
+    Tu navegador no soporta la etiqueta de video. Para ver el video, descarga el archivo y ábrelo localmente.
+  </video>
+  <a class="download" href="VID-20251103-WA0007.mp4" download>Descargar video</a>
+</div>
+
+<main>
+  <section class="card">
+    <div class="q">
+      <div class="qnum">1</div>
+      <div>
+        <h2 class="qtitle">¿Se cree usted afro? ¿Sí, no y por qué?</h2>
+        <p class="answer">Sí, me considero afro porque reconozco mis raíces, mi historia y mi cultura. Me siento parte de una comunidad que ha luchado y sigue luchando por sus derechos, su reconocimiento y su dignidad. Ser afro no solo es tener un color de piel, es también una forma de vivir, de resistir y de sentir orgullo por lo que somos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">2</div>
+      <div>
+        <h2 class="qtitle">¿Cómo creo mi identidad afro?</h2>
+        <p class="answer">Creo mi identidad afro conociendo mis orígenes, valorando mi cultura, mis costumbres, la historia de mis antepasados y la herencia que me dejaron. También la construyo día a día al respetar y amar mis raíces, mi cabello, mi piel y mi forma de ver el mundo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">3</div>
+      <div>
+        <h2 class="qtitle">¿Cómo fortalece su identidad?</h2>
+        <p class="answer">Fortalezco mi identidad afro aprendiendo sobre mi historia, participando en espacios culturales y compartiendo con personas que también valoran la afrodescendencia. Además, defiendo mi cultura frente a los estereotipos y mantengo viva la memoria de quienes lucharon por nuestra libertad y reconocimiento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">4</div>
+      <div>
+        <h2 class="qtitle">¿Cómo me auto percibo?</h2>
+        <p class="answer">Me auto percibo como una joven afrodescendiente orgullosa de su herencia, fuerte, valiente y consciente de que mi identidad es algo que me da poder. Me veo como una persona que quiere seguir aprendiendo y aportando a mi comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">5</div>
+      <div>
+        <h2 class="qtitle">¿Qué cosas no toleraría usted y por qué?</h2>
+        <p class="answer">No toleraría el racismo, la discriminación ni los comentarios que busquen menospreciar a alguien por su color de piel o su origen. No lo tolero porque todos merecemos respeto y porque durante mucho tiempo los afrodescendientes fuimos silenciados e invisibilizados, y eso debe cambiar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">6</div>
+      <div>
+        <h2 class="qtitle">¿Conoce algo usted de la Ley 70?</h2>
+        <p class="answer">Sí, la Ley 70 de 1993 es una ley muy importante para las comunidades afrocolombianas. Reconoce sus derechos colectivos sobre la tierra, la cultura, la educación y la participación. Fue una conquista que permitió que el Estado reconociera oficialmente la existencia y el valor de las comunidades negras en Colombia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">7</div>
+      <div>
+        <h2 class="qtitle">¿A qué se le llama ancestralidad?</h2>
+        <p class="answer">La ancestralidad es el conjunto de conocimientos, valores, tradiciones y costumbres que nos dejaron nuestros antepasados. Es la conexión espiritual y cultural con ellos, con la tierra, con la naturaleza y con nuestra historia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="q">
+      <div class="qnum">8</div>
+      <div>
+        <h2 class="qtitle">Mi territorio y su importancia</h2>
+        <p class="answer">Mi territorio es el lugar donde crecí, donde están mis raíces, mi comunidad y mis costumbres. Es importante porque allí se conserva nuestra cultura, nuestros saberes y nuestra forma de vida. Cuidar el territorio es cuidar nuestra identidad, nuestra historia y el futuro de nuestra gente.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © Página creada para proyecto educativo • Diseñado con HTML y CSS
+</footer>
+
+  </div>
+</body>
+</html>
